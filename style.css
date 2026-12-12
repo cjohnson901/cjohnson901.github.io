@@ -263,3 +263,85 @@ footer a {
         font-size: 0.9rem;
     }
 }
+
+/* Allow wide tables to scroll on smaller screens */
+.table-scroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Tablet layout: screens up to 900px */
+@media (max-width: 900px) {
+
+    /* Give navigation links more room for touch input */
+    nav {
+        width: 100%;
+        gap: 6px;
+    }
+
+    nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 8px;
+    }
+}
+
+/* Mobile layout: screens up to 650px */
+@media (max-width: 650px) {
+
+    /* Use more available space on small screens */
+    .container {
+        width: 94%;
+    }
+
+    .hero {
+        padding: 30px 0;
+    }
+
+    /* Keep tables readable with horizontal scrolling */
+    .table-scroll table {
+        min-width: 560px;
+    }
+
+    /* Prevent images from exceeding their containers */
+    figure {
+        margin: 12px 0;
+        max-width: 100%;
+    }
+
+    /* Keep long image credits within the screen */
+    figcaption {
+        overflow-wrap: anywhere;
+    }
+
+    /* Improve quiz question spacing */
+    #quiz-form fieldset {
+        min-width: 0;
+        padding: 12px;
+    }
+
+    /* Make answer choices easier to tap */
+    #quiz-form fieldset label {
+        min-height: 44px;
+        padding: 8px 4px;
+    }
+
+    /* Allow text answers to use the available width */
+    #quiz-form input[type="text"] {
+        max-width: 100%;
+    }
+
+    /* Make quiz buttons easier to use on phones */
+    #quiz-form .button {
+        width: 100%;
+        min-height: 44px;
+        margin-right: 0;
+        margin-top: 8px;
+    }
+
+    /* Keep result text inside the screen */
+    #quiz-results {
+        overflow-wrap: anywhere;
+    }
+}
